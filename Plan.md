@@ -13,6 +13,10 @@
 - Store parking locations as shapes
 - Change API to work with shapes
 - Add zones to support different prices
-- Add option to select between hourly or real-time payment
-- Allow user to submit a start and end of parking time
 - Add parking functionality
+
+## Iteration 4
+- Allow user to submit a start and end of parking time
+- Add option to select between hourly or real-time payment while booking a parking
+- Add prices to map
+
