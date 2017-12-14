@@ -16,7 +16,15 @@
 - Add parking functionality
 
 ## Iteration 4
-- Allow user to submit a start and end of parking time
 - Add option to select between hourly or real-time payment while booking a parking
+- Add user login and registration
+- After finishing the booking, price of the booking should pop up
+- Finishing parking (from API) should return price and additional information about parking
+
+## Iteration 5 (presentation)
+- Enhance front-end and UI (user related parts)
 - Add prices to map
+- Allow user to submit a start and end of parking time
+- Optimize API for better/faster UX
+- Fix some minor bugs
 
